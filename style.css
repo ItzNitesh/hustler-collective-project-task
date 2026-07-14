@@ -1,0 +1,587 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* From Uiverse.io by Creatlydev */
+.button {
+    text-decoration: none;
+    line-height: 1;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, .05);
+    background-color: #fff;
+    color: #121212;
+    border: none;
+    cursor: pointer;
+}
+
+.button-decor {
+    position: absolute;
+    inset: 0;
+    background-color: var(--clr);
+    transform: translateX(-100%);
+    transition: transform .3s;
+    z-index: 0;
+}
+
+.button-content {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+}
+
+.button__icon {
+    width: 48px;
+    height: 40px;
+    background-color: var(--clr);
+    display: grid;
+    place-items: center;
+}
+
+.button__text {
+    display: inline-block;
+    transition: color .2s;
+    padding: 2px 1.5rem 2px;
+    padding-left: .75rem;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    max-width: 150px;
+}
+
+.button:hover .button__text {
+    color: #fff;
+}
+
+.button:hover .button-decor {
+    transform: translate(0);
+}
+
+.header {
+    background: linear-gradient(to bottom,
+            rgb(255, 255, 255) 0%,
+            rgba(255, 255, 255, 0.5) 50%,
+            rgba(255, 255, 255, 0.15) 100%);
+}
+
+.nav-item a {
+    font-size: 16px;
+    color: rgb(0, 0, 0) !important;
+    font-weight: 600;
+    transition: .5s ease-in-out;
+}
+
+.nav-item a:hover {
+    color: #228c22 !important;
+}
+
+.dropdown-menu a:hover {
+    background-color: #228c22 !important;
+    color: #fff !important;
+}
+
+.carousel-inner .carousel-item img {
+    height: 100vh !important;
+}
+
+.main-page {
+    position: relative;
+}
+
+.header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 99;
+}
+
+.carousel-item {
+    position: relative;
+}
+
+.carousel-item::after {
+    content: "";
+    background-color: #000000a1;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.carousel-caption {
+    z-index: 999;
+}
+
+.parallax-section {
+    background-image: linear-gradient(#000000ab, #000000ab),
+        url("./img/banner-2.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+}
+
+
+.why-us {
+    background: #f8fafc;
+}
+
+.section-tag {
+    color: #228c22;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.section-desc {
+    max-width: 700px;
+    margin: auto;
+    color: #64748b;
+}
+
+.feature-card {
+
+    background: #fff;
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    position: relative;
+
+    height: 100%;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+
+    transition: .4s;
+}
+
+.feature-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
+
+}
+
+.icon-box {
+
+    width: 80px;
+
+    height: 80px;
+
+    border-radius: 50%;
+
+    background: #eaf2ff;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 34px;
+
+    color: #228c22;
+
+    margin-bottom: 25px;
+
+}
+
+.feature-card h3 {
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+
+}
+
+.feature-card p {
+
+    color: #64748b;
+
+    line-height: 1.8;
+
+}
+
+.plus-btn {
+
+    position: absolute;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    background: #228c22;
+
+    color: #fff;
+
+    font-size: 22px;
+
+    transition: .3s;
+
+}
+
+.plus-btn:hover {
+
+    transform: rotate(90deg);
+
+    background: #0d380d;
+
+}
+
+.modal-content {
+
+    border-radius: 20px;
+
+    border: none;
+
+}
+
+
+
+.custom-accordion .accordion-item {
+    border: none;
+    border-radius: 15px !important;
+    overflow: hidden;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+}
+
+.custom-accordion .accordion-button {
+    padding: 22px;
+    font-size: 18px;
+    font-weight: 600;
+    background: #fff;
+    color: #222;
+    box-shadow: none;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background: #228c22;
+    color: #fff;
+}
+
+.custom-accordion .accordion-button:focus {
+    box-shadow: none;
+}
+
+.custom-accordion .accordion-body {
+    padding: 22px;
+    line-height: 1.8;
+    color: #666;
+    background: #fff;
+}
+
+.custom-accordion .accordion-button::after {
+    filter: brightness(0);
+}
+
+.custom-accordion .accordion-button:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+}
+
+
+.testimonial {
+
+    background: #f8fafc;
+
+}
+
+.testimonial-card {
+
+    background: #fff;
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+
+}
+
+.testimonial-card img {
+
+    width: 90px !important;
+
+    height: 90px;
+
+    border-radius: 50%;
+
+    margin: auto;
+
+    margin-bottom: 20px;
+
+}
+
+.testimonial-card h4 {
+
+    font-weight: 700;
+
+    margin-bottom: 5px;
+
+}
+
+.testimonial-card span {
+
+    color: #228c22;
+
+    display: block;
+
+    margin-bottom: 15px;
+
+}
+
+.testimonial-card p {
+
+    color: #666;
+
+    line-height: 1.8;
+
+}
+
+/* Custom Arrow */
+
+.owl-nav {
+
+    display: flex !important;
+
+    justify-content: center;
+
+    margin-top: 35px;
+
+    gap: 15px;
+
+}
+
+.owl-nav button {
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50% !important;
+
+    background: #228c22 !important;
+
+    color: #fff !important;
+
+    font-size: 20px !important;
+
+    transition: .3s;
+
+}
+
+.owl-nav button:hover {
+
+    background: #0f172a !important;
+
+}
+
+
+
+.sub-heading {
+    color: #228c22;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.services-tab h2 {
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.services-tab p {
+    color: #666;
+}
+
+.tab-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-bottom: 50px;
+
+}
+
+.tab-btn {
+
+    border: none;
+
+    padding: 14px 30px;
+
+    border-radius: 50px;
+
+    background: #fff;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+
+    transition: .3s;
+
+    font-weight: 600;
+
+}
+
+.tab-btn.active {
+
+    background: #228c22;
+
+    color: #fff;
+
+}
+
+.tab-content {
+
+    display: none;
+
+    animation: fade .4s;
+
+}
+
+.tab-content.active {
+
+    display: block;
+
+}
+
+.tab-content img {
+
+    border-radius: 20px;
+
+}
+
+@keyframes fade {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+.footer {
+    background: #0f172a;
+    color: #fff;
+}
+
+.footer .logo {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.footer h5 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer p {
+    color: #cbd5e1;
+}
+
+.footer ul li {
+    margin-bottom: 10px;
+}
+
+.footer ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.footer ul li a:hover {
+    color: #228c22;
+    padding-left: 5px;
+}
+
+.footer hr {
+    border-color: rgba(255, 255, 255, .2);
+}
+
+@media (max-width:991px) {
+    .carousel-inner .carousel-item img {
+    height: 85vh !important;
+    object-fit: cover;
+}
+.carousel-caption p{
+    font-size: 13px;
+}
+.carousel-caption h3{
+    font-size: 20px;
+}
+
+.section-title{
+    font-size: 20px;
+}
+.faq-section .display-5{
+    font-size: 20px;
+}
+
+.testimonial .display-5{
+    font-size: 20px;
+}
+.services-tab h2{
+    font-size: 20px;
+}
+.tab-btn{
+    padding: 7px 15px;
+    font-size: 13px;
+}
+
+    .parallax-section {
+        background-attachment: scroll;
+        min-height: 450px;
+        padding: 80px 0;
+    }
+
+    .parallax-section h2 {
+        font-size: 2rem;
+    }
+
+    .parallax-section p {
+        font-size: 1rem;
+    }
+
+}
